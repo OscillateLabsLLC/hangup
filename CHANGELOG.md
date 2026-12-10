@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/OscillateLabsLLC/hangup/compare/v1.0.1...v1.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* allow ovos-workshop 7.x so Hangup installs with ovos-core 2.1 ([615d6fd](https://github.com/OscillateLabsLLC/hangup/commit/615d6fdb182571ae666301378ab2c0c8bca65f22))
+* allow ovos-workshop 7.x so Hangup installs with ovos-core 2.1 ([6949c39](https://github.com/OscillateLabsLLC/hangup/commit/6949c39d4e4ff191b3cc0d0ab7204d5be3b41a6a))
+
 ## [1.0.1](https://github.com/OscillateLabsLLC/hangup/compare/v1.0.0...v1.0.1) (2026-11-04)
 
 
