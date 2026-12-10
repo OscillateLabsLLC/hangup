@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -626,6 +626,7 @@ dev = [
 ]
 test = [
     { name = "ovos-plugin-manager" },
+    { name = "packaging" },
     { name = "pytest" },
     { name = "pytest-cov" },
 ]
@@ -635,7 +636,8 @@ requires-dist = [
     { name = "ovos-bus-client", specifier = ">=0.1.6" },
     { name = "ovos-plugin-manager", marker = "extra == 'test'" },
     { name = "ovos-utils", specifier = ">=0.8.1" },
-    { name = "ovos-workshop", specifier = ">=0.1.7,!=1.*,!=2.*,!=3.*,!=4.*,!=5.*,!=6.*,!=7.*" },
+    { name = "ovos-workshop", specifier = ">=0.1.7,!=1.*,!=2.*,!=3.*,!=4.*,!=5.*,!=6.*" },
+    { name = "packaging", marker = "extra == 'test'" },
     { name = "pylint", marker = "extra == 'dev'", specifier = ">=3.0.0" },
     { name = "pytest", marker = "extra == 'test'" },
     { name = "pytest-cov", marker = "extra == 'test'" },

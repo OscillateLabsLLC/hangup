@@ -24,7 +24,7 @@ Hangup installed.
 pip install ovos-skill-hangup
 ```
 
-Python 3.11-3.14. Works with ovos-workshop 0.x (Neon) and current OVOS.
+Python 3.11-3.14. Works with ovos-workshop 0.x (Neon), 7.x (stable ovos-core 2.1) and current OVOS.
 
 ## Settings
 

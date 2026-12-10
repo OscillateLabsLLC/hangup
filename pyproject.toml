@@ -22,16 +22,18 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 requires-python = ">=3.11"
-# Both ovos-workshop APIs: 0.x (Neon Hub pins and runs 0.1.7) and current OVOS (9.x).
+# The ovos-workshop lines CI runs: 0.x (Neon Hub pins and runs 0.1.7), 7.x (stable ovos-core 2.1 caps
+# ovos-workshop below 8) and 8 or later. 1.x-6.x stay excluded because CI does not run them.
 dependencies = [
     "ovos-bus-client>=0.1.6",
-    "ovos-workshop>=0.1.7,!=1.*,!=2.*,!=3.*,!=4.*,!=5.*,!=6.*,!=7.*",
+    "ovos-workshop>=0.1.7,!=1.*,!=2.*,!=3.*,!=4.*,!=5.*,!=6.*",
     "ovos-utils>=0.8.1",
 ]
 
 [project.optional-dependencies]
 test = [
     "ovos-plugin-manager",
+    "packaging",
     "pytest",
     "pytest-cov",
 ]
